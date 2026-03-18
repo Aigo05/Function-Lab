@@ -14,9 +14,10 @@ name()
 print("---------------------------")
 print("3.Count to 5, starting at 1!")
 def count_to_5():
-    print("1.2.3.4.5")
+    for i in range(1, 6):
+        print(i)
 
-1-5
+count_to_5()
 print("---------------------------")
 def joke():
     print("Are you all alright? No you are all all left...")
